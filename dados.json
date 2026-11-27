@@ -1,0 +1,27 @@
+{
+    "pacientes": [
+        {
+            "nome": "Breno",
+            "cpf": "12345678910",
+            "nascimento": "15/03/2000",
+            "telefone": "98999990000",
+            "tipo_sanguineo": "O+"
+        }
+    ],
+    "medicos": [
+        {
+            "nome": "Carlos",
+            "crm": "12345",
+            "especialidade": "Cardiologia"
+        }
+    ],
+    "consultas": [
+        {
+            "id": 1,
+            "cpf": "12345678910",
+            "crm": "12345",
+            "data": "10/12/2026",
+            "hora": "09:00"
+        }
+    ]
+}
